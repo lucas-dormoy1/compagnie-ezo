@@ -1,0 +1,54 @@
+<div class="carousel">
+  <div class="track" #track [id]="trackId" (scroll)="onScroll()" tabindex="0">
+    @for (slide of slides; track $index; let i = $index) {
+      <div
+        class="slide"
+        [class.landscapes]="slide.layout === 'landscapes'"
+        role="group"
+        aria-roledescription="slide"
+        [attr.aria-label]="(i + 1) + ' / ' + slides.length"
+      >
+        @for (photo of slide.photos; track photo) {
+          <div class="cell">
+            <img [ngSrc]="photo" alt="" fill />
+          </div>
+        }
+      </div>
+    }
+  </div>
+
+  <button
+    type="button"
+    class="nav prev"
+    [attr.aria-controls]="trackId"
+    (click)="goTo(current - 1)"
+    aria-label="Photos précédentes"
+    i18n-aria-label
+  ></button>
+  <button
+    type="button"
+    class="nav next"
+    [attr.aria-controls]="trackId"
+    (click)="goTo(current + 1)"
+    aria-label="Photos suivantes"
+    i18n-aria-label
+  ></button>
+</div>
+
+<div class="dots">
+  @for (slide of slides; track $index; let i = $index) {
+    <button
+      type="button"
+      class="dot"
+      [class.active]="i === current"
+      [attr.aria-current]="i === current"
+      [attr.aria-controls]="trackId"
+      [attr.aria-label]="dotLabel(i)"
+      (click)="goTo(i)"
+    ></button>
+  }
+</div>
+
+<p class="visually-hidden" aria-live="polite" aria-atomic="true" i18n>
+  Photos {{ current + 1 }} sur {{ slides.length }}
+</p>

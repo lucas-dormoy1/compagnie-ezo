@@ -69,35 +69,17 @@
     </mat-card>
     <mat-card class="news-card">
       <mat-card-content class="news-card-content-with-image">
-        <div class="meduses-video-wrapper">
-          <iframe
-            class="meduses-video"
-            src="https://www.youtube.com/embed/4q652VLdOto"
-            title="Teaser : Tuning in to the senses - Compagnie EZO"
-            i18n-title
-            frameborder="0"
-            allow="
-              accelerometer;
-              autoplay;
-              clipboard-write;
-              encrypted-media;
-              gyroscope;
-              picture-in-picture;
-              web-share;
-            "
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-          ></iframe>
-        </div>
+        <app-photo-carousel
+          class="tuning-carousel"
+          [slides]="tuningSlides"
+          [label]="tuningCarouselLabel"
+        ></app-photo-carousel>
         <div class="news-card-side">
           <div class="news-title" i18n>
-            Performance <i>Tuning in to the senses</i>
+            <i>Tuning in to the senses</i>
           </div>
-          <div class="news-subtitle" i18n>Samedi 24 octobre 2026 à 11h30 et 14h30</div>
-          <div class="news-subtitle" i18n>Festival Parcours de l'art - Eglise des Célestins à Avignon</div>
-          <div class="news-text" i18n>
-            Dans le cadre d’une carte blanche imaginée par l'Éveilleur dans la continuité du programme européen SEED - Social and Ecological Engagement through Dance - et en collaboration avec le festival d’art contemporain Parcours de l’art, la compagnie propose une performance participative.
-          </div>
+          <div class="news-text" i18n>Retour sur la médiation performative au sein des expositions du Parcours de l'art
+            en octobre 2026 avec les participants du programme SEED</div>
           <app-mat-know-more
             class="news-card-know-more"
             link="/projects/tuning-in-to-the-senses"

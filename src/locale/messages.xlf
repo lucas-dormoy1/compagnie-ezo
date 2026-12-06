@@ -371,8 +371,8 @@
       <trans-unit id="2021381561853487870" datatype="html">
         <source> Concours chorégraphique Bucles &amp; Carme&apos;n&apos;Dansa au sein du festival Bucles à Valencia le 5 octobre 2025 en Espagne. </source>
       </trans-unit>
-      <trans-unit id="8241516022283501064" datatype="html">
-        <source> Performance <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Tuning in to the senses<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></source>
+      <trans-unit id="1887611540708076102" datatype="html">
+        <source><x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Tuning in to the senses<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></source>
       </trans-unit>
       <trans-unit id="3032167385224756685" datatype="html">
         <source> Redécouvrez le teaser des pièces de la compagnie </source>
@@ -650,9 +650,6 @@
       <trans-unit id="929079257013531791" datatype="html">
         <source>Assistante</source>
       </trans-unit>
-      <trans-unit id="2407496557954741347" datatype="html">
-        <source>Teaser : Tuning in to the senses - Compagnie EZO</source>
-      </trans-unit>
       <trans-unit id="448222260583648779" datatype="html">
         <source> L&apos;horizon est fait de petits cailloux </source>
       </trans-unit>
@@ -676,15 +673,6 @@
       </trans-unit>
       <trans-unit id="8912214099277392632" datatype="html">
         <source>logo de l&apos;Université Lumière Lyon 2</source>
-      </trans-unit>
-      <trans-unit id="3648515396647459757" datatype="html">
-        <source>Festival Parcours de l&apos;art - Eglise des Célestins à Avignon</source>
-      </trans-unit>
-      <trans-unit id="6953215822755449641" datatype="html">
-        <source> Dans le cadre d’une carte blanche imaginée par l&apos;Éveilleur dans la continuité du programme européen SEED - Social and Ecological Engagement through Dance - et en collaboration avec le festival d’art contemporain Parcours de l’art, la compagnie propose une performance participative. </source>
-      </trans-unit>
-      <trans-unit id="7001386783189092493" datatype="html">
-        <source>Samedi 24 octobre 2026 à 11h30 et 14h30</source>
       </trans-unit>
       <trans-unit id="3648172531708107723" datatype="html">
         <source> Janvier 2024 : stage tous niveaux au Centre Chorégraphique Le Cycle Lyon </source>
@@ -742,6 +730,24 @@
       </trans-unit>
       <trans-unit id="7497789257215860128" datatype="html">
         <source>Lire le teaser du documentaire Danser le lien</source>
+      </trans-unit>
+      <trans-unit id="1154611886419582515" datatype="html">
+        <source>Photos suivantes</source>
+      </trans-unit>
+      <trans-unit id="2184740428387842896" datatype="html">
+        <source>Photos précédentes</source>
+      </trans-unit>
+      <trans-unit id="2152829612426926686" datatype="html">
+        <source> Photos <x id="INTERPOLATION" equiv-text="{{ current + 1 }}"/> sur <x id="INTERPOLATION_1" equiv-text="{{ slides.length }}"/> </source>
+      </trans-unit>
+      <trans-unit id="8792876840138700834" datatype="html">
+        <source>Retour sur la médiation performative au sein des expositions du Parcours de l&apos;art en octobre 2026 avec les participants du programme SEED</source>
+      </trans-unit>
+      <trans-unit id="5219934433541244393" datatype="html">
+        <source>Photos de la performance Tuning in to the senses au Parcours de l&apos;art à Avignon</source>
+      </trans-unit>
+      <trans-unit id="6338526960544122565" datatype="html">
+        <source>Afficher les photos <x id="INDEX" equiv-text="index + 1"/> sur <x id="TOTAL" equiv-text="this.slides.length"/></source>
       </trans-unit>
     </body>
   </file>

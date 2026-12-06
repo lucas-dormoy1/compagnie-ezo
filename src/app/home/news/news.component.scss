@@ -172,6 +172,11 @@
   min-width: 0;
 }
 
+.tuning-carousel {
+  flex: 0 0 auto;
+  width: min(100%, clamp(18rem, 32vw, 34rem));
+}
+
 .meduses-video {
   width: 100%;
   height: 100%;
@@ -223,6 +228,10 @@
 
   .meduses-video-wrapper {
     width: 90vw;
+  }
+
+  .tuning-carousel {
+    width: min(90vw, 34rem);
   }
 
   .news-card-side {

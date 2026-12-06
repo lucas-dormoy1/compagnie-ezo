@@ -494,9 +494,9 @@
         <source> Concours chorégraphique Bucles &amp; Carme&apos;n&apos;Dansa au sein du festival Bucles à Valencia le 5 octobre 2025 en Espagne. </source>
         <target> Bucles &amp; Carme&apos;n&apos;Dansa choreographic competition at the Bucles festival in Valencia, Spain, October 5, 2025. </target>
       </trans-unit>
-      <trans-unit id="8241516022283501064" datatype="html">
-        <source> Performance <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Tuning in to the senses<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></source>
-        <target> Performance <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Tuning in to the senses<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></target>
+      <trans-unit id="1887611540708076102" datatype="html">
+        <source><x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Tuning in to the senses<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></source>
+        <target><x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Tuning in to the senses<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></target>
       </trans-unit>
       <trans-unit id="5187009882101538598" datatype="html">
         <source><x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Moon Souls<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></source>
@@ -874,10 +874,6 @@
         <source>Vidéo : Moon Souls - Compagnie EZO</source>
         <target>Video: Moon Souls - Compagnie EZO</target>
       </trans-unit>
-      <trans-unit id="2407496557954741347" datatype="html">
-        <source>Teaser : Tuning in to the senses - Compagnie EZO</source>
-        <target>Teaser: Tuning in to the senses - Compagnie EZO</target>
-      </trans-unit>
       <trans-unit id="4989546216130524180" datatype="html">
         <source>Vidéo : Tuning in to the senses - Compagnie EZO</source>
         <target>Video: Tuning in to the senses - Compagnie EZO</target>
@@ -901,18 +897,6 @@
       <trans-unit id="8912214099277392632" datatype="html">
         <source>logo de l&apos;Université Lumière Lyon 2</source>
         <target>Université Lumière Lyon 2 logo</target>
-      </trans-unit>
-      <trans-unit id="7001386783189092493" datatype="html">
-        <source>Samedi 24 octobre 2026 à 11h30 et 14h30</source>
-        <target>Saturday 24 October 2026 at 11:30am and 2:30pm</target>
-      </trans-unit>
-      <trans-unit id="3648515396647459757" datatype="html">
-        <source>Festival Parcours de l&apos;art - Eglise des Célestins à Avignon</source>
-        <target>Festival Parcours de l&apos;art - Eglise des Célestins in Avignon</target>
-      </trans-unit>
-      <trans-unit id="6953215822755449641" datatype="html">
-        <source> Dans le cadre d’une carte blanche imaginée par l&apos;Éveilleur dans la continuité du programme européen SEED - Social and Ecological Engagement through Dance - et en collaboration avec le festival d’art contemporain Parcours de l’art, la compagnie propose une performance participative. </source>
-        <target> As part of a “carte blanche” initiative designed by L&apos;Éveilleur as a continuation of the European program SEED—Social and Ecological Engagement through Dance—and in collaboration with the Parcours de l’art contemporary art festival, the company is presenting a participatory performance. </target>
       </trans-unit>
       <trans-unit id="3668301216139275717" datatype="html">
         <source> Mars 2026 : workshop avec les danseurs en formation de la compagnie Hallet Eghayan à Lyon </source>
@@ -989,6 +973,30 @@
       <trans-unit id="7497789257215860128" datatype="html">
         <source>Lire le teaser du documentaire Danser le lien</source>
         <target>Play the teaser of the documentary Danser le lien</target>
+      </trans-unit>
+      <trans-unit id="2184740428387842896" datatype="html">
+        <source>Photos précédentes</source>
+        <target>Previous photos</target>
+      </trans-unit>
+      <trans-unit id="1154611886419582515" datatype="html">
+        <source>Photos suivantes</source>
+        <target>Next photos</target>
+      </trans-unit>
+      <trans-unit id="8792876840138700834" datatype="html">
+        <source>Retour sur la médiation performative au sein des expositions du Parcours de l&apos;art en octobre 2026 avec les participants du programme SEED</source>
+        <target>A look back at the performative mediation within the exhibitions of the Parcours de l&apos;art in October 2026 with participants from the SEED programme</target>
+      </trans-unit>
+      <trans-unit id="5219934433541244393" datatype="html">
+        <source>Photos de la performance Tuning in to the senses au Parcours de l&apos;art à Avignon</source>
+        <target>Photos of the performance Tuning in to the senses at the Parcours de l&apos;art in Avignon</target>
+      </trans-unit>
+      <trans-unit id="2152829612426926686" datatype="html">
+        <source> Photos <x id="INTERPOLATION" equiv-text="{{ current + 1 }}"/> sur <x id="INTERPOLATION_1" equiv-text="{{ slides.length }}"/> </source>
+        <target> Photos <x id="INTERPOLATION" equiv-text="{{ current + 1 }}"/> of <x id="INTERPOLATION_1" equiv-text="{{ slides.length }}"/> </target>
+      </trans-unit>
+      <trans-unit id="6338526960544122565" datatype="html">
+        <source>Afficher les photos <x id="INDEX" equiv-text="index + 1"/> sur <x id="TOTAL" equiv-text="this.slides.length"/></source>
+        <target>Show photos <x id="INDEX" equiv-text="index + 1"/> of <x id="TOTAL" equiv-text="this.slides.length"/></target>
       </trans-unit>
     </body>
   </file>
