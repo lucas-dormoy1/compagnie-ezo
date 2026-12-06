@@ -970,10 +970,6 @@
         <source>Jeudi 4 février 2027 à l&apos;Université Lyon 2 à Bron</source>
         <target>Thursday, February 4, 2027 at Université Lyon 2 in Bron</target>
       </trans-unit>
-      <trans-unit id="7549756302899006512" datatype="html">
-        <source>Capture du documentaire Danser le lien</source>
-        <target>Still from the documentary Danser le lien</target>
-      </trans-unit>
       <trans-unit id="1873484773965474567" datatype="html">
         <source><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span&gt;"/>Documentaire <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Danser le lien<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
         <target><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span&gt;"/>Documentary <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Danser le lien<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></target>
@@ -985,6 +981,14 @@
       <trans-unit id="7167331530983705088" datatype="html">
         <source>Du 1<x id="START_SUPERSCRIPT" ctype="x-sup" equiv-text="&lt;sup&gt;"/>er<x id="CLOSE_SUPERSCRIPT" ctype="x-sup" equiv-text="&lt;/sup&gt;"/> au 4 février 2027 à l&apos;Université Lyon 2 à Bron</source>
         <target>February 1 to 4, 2027 at Université Lyon 2 in Bron</target>
+      </trans-unit>
+      <trans-unit id="7035990309400298777" datatype="html">
+        <source>Teaser : Danser le lien - Compagnie EZO</source>
+        <target>Teaser: Danser le lien - Compagnie EZO</target>
+      </trans-unit>
+      <trans-unit id="7497789257215860128" datatype="html">
+        <source>Lire le teaser du documentaire Danser le lien</source>
+        <target>Play the teaser of the documentary Danser le lien</target>
       </trans-unit>
     </body>
   </file>

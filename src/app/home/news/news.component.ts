@@ -12,4 +12,5 @@ import { MatKnowMoreComponent } from '../../shared/mat-know-more/mat-know-more.c
 })
 export class NewsComponent {
   public learnMoreAboutDuet: string = $localize`En savoir plus sur le duo`;
+  public playDocuTeaser = false;
 }

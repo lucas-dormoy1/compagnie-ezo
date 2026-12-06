@@ -31,14 +31,34 @@
     </mat-card>
     <mat-card class="news-card">
       <mat-card-content class="news-card-content-with-image">
-        <img
-          ngSrc="assets/home/docu_danse.jpg"
-          alt="Capture du documentaire Danser le lien"
-          i18n-alt
-          class="news-docu-image"
-          width="1435"
-          height="862"
-        />
+        <div class="meduses-video-wrapper">
+          @if (playDocuTeaser) {
+            <iframe
+              class="meduses-video"
+              src="https://player.vimeo.com/video/1184129179?autoplay=1"
+              title="Teaser : Danser le lien - Compagnie EZO"
+              i18n-title
+              allow="autoplay; fullscreen; picture-in-picture; clipboard-write"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          } @else {
+            <button
+              type="button"
+              class="video-thumbnail"
+              (click)="playDocuTeaser = true"
+              aria-label="Lire le teaser du documentaire Danser le lien"
+              i18n-aria-label
+            >
+              <img
+                ngSrc="assets/home/docu_danse.jpg"
+                alt=""
+                fill
+              />
+              <span class="play-icon" aria-hidden="true"></span>
+            </button>
+          }
+        </div>
         <div class="news-card-side">
           <div class="news-title" i18n><span>Documentaire <i>Danser le lien</i></span></div>
           <div class="news-text" i18n>
