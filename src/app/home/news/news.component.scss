@@ -122,6 +122,12 @@
   aspect-ratio: 16 / 9;
 }
 
+.news-docu-image {
+  width: min(100%, 60rem);
+  min-width: 0;
+  height: auto;
+}
+
 .meduses-video-wrapper {
   width: min(100%, 60rem);
   aspect-ratio: 16 / 9;

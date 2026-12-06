@@ -380,9 +380,6 @@
       <trans-unit id="5187009882101538598" datatype="html">
         <source><x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Moon Souls<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></source>
       </trans-unit>
-      <trans-unit id="5413259969655671590" datatype="html">
-        <source>Informations SEED &amp; ateliers</source>
-      </trans-unit>
       <trans-unit id="2424712534159677200" datatype="html">
         <source> Rencontres chorégraphiques Le Transverse à Paris le vendredi 10 avril 2026 </source>
       </trans-unit>
@@ -653,9 +650,6 @@
       <trans-unit id="929079257013531791" datatype="html">
         <source>Assistante</source>
       </trans-unit>
-      <trans-unit id="6464561437936624830" datatype="html">
-        <source>Billetterie</source>
-      </trans-unit>
       <trans-unit id="2407496557954741347" datatype="html">
         <source>Teaser : Tuning in to the senses - Compagnie EZO</source>
       </trans-unit>
@@ -677,38 +671,11 @@
       <trans-unit id="4739496835866797007" datatype="html">
         <source>Présentations</source>
       </trans-unit>
-      <trans-unit id="1862999006811062863" datatype="html">
-        <source> Stage de danse autour des oeuvres de l&apos;exposition Horizons &quot;Arts - Nature&quot; en Sancy 2026, encadré par Marielle Brun et Estelle Bézombes. </source>
-      </trans-unit>
-      <trans-unit id="255024094240350301" datatype="html">
-        <source>Informations et inscriptions</source>
-      </trans-unit>
-      <trans-unit id="7051198235966951271" datatype="html">
-        <source>Stage de danse</source>
-      </trans-unit>
-      <trans-unit id="8632724254636144122" datatype="html">
-        <source>Affiche du stage de danse</source>
-      </trans-unit>
       <trans-unit id="3217280118739616153" datatype="html">
         <source>Création 2025</source>
       </trans-unit>
       <trans-unit id="8912214099277392632" datatype="html">
         <source>logo de l&apos;Université Lumière Lyon 2</source>
-      </trans-unit>
-      <trans-unit id="1792494618936491500" datatype="html">
-        <source>26 septembre 2026 - 10h à 16h</source>
-      </trans-unit>
-      <trans-unit id="5312573923825939488" datatype="html">
-        <source>Version déambulatoire pour le Musée de l&apos;Ecole des Peintres de Murol</source>
-      </trans-unit>
-      <trans-unit id="5996877369143428999" datatype="html">
-        <source>Stage national de Passeurs de Danse</source>
-      </trans-unit>
-      <trans-unit id="2954491311510737672" datatype="html">
-        <source>Dimanche 20 septembre 2026 : Représentations à 14h30 et 16h et atelier ouvert au public à 15h15</source>
-      </trans-unit>
-      <trans-unit id="7051430046994831143" datatype="html">
-        <source>Vendredi 18 septembre 2026 à 15h : Répétition ouverte pour les élèves de l&apos;école de Murol</source>
       </trans-unit>
       <trans-unit id="3648515396647459757" datatype="html">
         <source>Festival Parcours de l&apos;art - Eglise des Célestins à Avignon</source>
@@ -746,20 +713,32 @@
       <trans-unit id="2143896000350359633" datatype="html">
         <source>Vidéo : Performance in situ Musée - Compagnie EZO</source>
       </trans-unit>
-      <trans-unit id="1311936214471600466" datatype="html">
-        <source>Représentation le vendredi 2 octobre 2026 à 20h au Théatre Quai de Scène à Strasbourg</source>
-      </trans-unit>
-      <trans-unit id="1355367991863371395" datatype="html">
-        <source>Scène ouverte MAGMA</source>
-      </trans-unit>
-      <trans-unit id="4056387237856226574" datatype="html">
-        <source>Plus d&apos;informations</source>
-      </trans-unit>
-      <trans-unit id="4848231177053495405" datatype="html">
-        <source>Représentation le dimanche 25 octobre 2026 au CCN de Nantes</source>
-      </trans-unit>
       <trans-unit id="4328702255864943783" datatype="html">
         <source>En savoir plus sur le duo</source>
+      </trans-unit>
+      <trans-unit id="102285735155722818" datatype="html">
+        <source>Jeudi 4 février 2027 à l&apos;Université Lyon 2 à Bron</source>
+      </trans-unit>
+      <trans-unit id="1873484773965474567" datatype="html">
+        <source><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span&gt;"/>Documentaire <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Danser le lien<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+      </trans-unit>
+      <trans-unit id="3262277490908350664" datatype="html">
+        <source>Résidences de création</source>
+      </trans-unit>
+      <trans-unit id="4765601603776856620" datatype="html">
+        <source>Sortie de résidence</source>
+      </trans-unit>
+      <trans-unit id="5017162249142807245" datatype="html">
+        <source> Première du film le samedi 20 mars 2027 au Salon du Matrimoine au Rize à Villeurbanne. </source>
+      </trans-unit>
+      <trans-unit id="7387959702839782726" datatype="html">
+        <source>Du 11 au 15 janvier 2027 au KLAP Maison pour la danse à Marseille</source>
+      </trans-unit>
+      <trans-unit id="7549756302899006512" datatype="html">
+        <source>Capture du documentaire Danser le lien</source>
+      </trans-unit>
+      <trans-unit id="7167331530983705088" datatype="html">
+        <source>Du 1<x id="START_SUPERSCRIPT" ctype="x-sup" equiv-text="&lt;sup&gt;"/>er<x id="CLOSE_SUPERSCRIPT" ctype="x-sup" equiv-text="&lt;/sup&gt;"/> au 4 février 2027 à l&apos;Université Lyon 2 à Bron</source>
       </trans-unit>
     </body>
   </file>

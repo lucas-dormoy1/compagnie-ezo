@@ -506,10 +506,6 @@
         <source> Redécouvrez le teaser des pièces de la compagnie </source>
         <target> Rediscover the teaser of the company&apos;s pieces </target>
       </trans-unit>
-      <trans-unit id="5413259969655671590" datatype="html">
-        <source>Informations SEED &amp; ateliers</source>
-        <target>SEED information &amp; workshops</target>
-      </trans-unit>
       <trans-unit id="2746635556768697091" datatype="html">
         <source> Répétition ouverte au public Aux Échappées Belles à Lyon le samedi 21 mars 2026 </source>
         <target> Open rehearsal at Aux Échappées Belles in Lyon on Saturday, 21 March 2026 </target>
@@ -870,10 +866,6 @@
         <source>logo du Duncan Dance Research Center</source>
         <target>Duncan Dance Research Center logo</target>
       </trans-unit>
-      <trans-unit id="6464561437936624830" datatype="html">
-        <source>Billetterie</source>
-        <target>Tickets</target>
-      </trans-unit>
       <trans-unit id="448222260583648779" datatype="html">
         <source> L&apos;horizon est fait de petits cailloux </source>
         <target> L&apos;horizon est fait de petits cailloux </target>
@@ -902,22 +894,6 @@
         <source> Répétition ouverte Aux Échappées Belles à Lyon le 23 février 2025. </source>
         <target> Open rehearsal at Aux Échappées Belles in February 2025, in Lyon. </target>
       </trans-unit>
-      <trans-unit id="8632724254636144122" datatype="html">
-        <source>Affiche du stage de danse</source>
-        <target>Dance workshop poster</target>
-      </trans-unit>
-      <trans-unit id="7051198235966951271" datatype="html">
-        <source>Stage de danse</source>
-        <target>Dance workshop</target>
-      </trans-unit>
-      <trans-unit id="1862999006811062863" datatype="html">
-        <source> Stage de danse autour des oeuvres de l&apos;exposition Horizons &quot;Arts - Nature&quot; en Sancy 2026, encadré par Marielle Brun et Estelle Bézombes. </source>
-        <target> Dance workshop inspired by the works of the Horizons &quot;Arts - Nature&quot; en Sancy 2026 exhibition, led by Marielle Brun and Estelle Bézombes. </target>
-      </trans-unit>
-      <trans-unit id="255024094240350301" datatype="html">
-        <source>Informations et inscriptions</source>
-        <target>Information and registration</target>
-      </trans-unit>
       <trans-unit id="3217280118739616153" datatype="html">
         <source>Création 2025</source>
         <target>2025 Creation</target>
@@ -925,26 +901,6 @@
       <trans-unit id="8912214099277392632" datatype="html">
         <source>logo de l&apos;Université Lumière Lyon 2</source>
         <target>Université Lumière Lyon 2 logo</target>
-      </trans-unit>
-      <trans-unit id="5312573923825939488" datatype="html">
-        <source>Version déambulatoire pour le Musée de l&apos;Ecole des Peintres de Murol</source>
-        <target>Walk-around version for the Musée de l&apos;Ecole des Peintres de Murol</target>
-      </trans-unit>
-      <trans-unit id="7051430046994831143" datatype="html">
-        <source>Vendredi 18 septembre 2026 à 15h : Répétition ouverte pour les élèves de l&apos;école de Murol</source>
-        <target>Friday 18 September 2026 at 3pm: Open rehearsal for pupils of the Murol school</target>
-      </trans-unit>
-      <trans-unit id="2954491311510737672" datatype="html">
-        <source>Dimanche 20 septembre 2026 : Représentations à 14h30 et 16h et atelier ouvert au public à 15h15</source>
-        <target>Sunday 20 September 2026: Performances at 2:30pm and 4pm and workshop open to the public at 3:15pm</target>
-      </trans-unit>
-      <trans-unit id="5996877369143428999" datatype="html">
-        <source>Stage national de Passeurs de Danse</source>
-        <target>Passeurs de Danse national workshop</target>
-      </trans-unit>
-      <trans-unit id="1792494618936491500" datatype="html">
-        <source>26 septembre 2026 - 10h à 16h</source>
-        <target>26 September 2026 - 10am to 4pm</target>
       </trans-unit>
       <trans-unit id="7001386783189092493" datatype="html">
         <source>Samedi 24 octobre 2026 à 11h30 et 14h30</source>
@@ -994,25 +950,41 @@
         <source>Vidéo : Performance in situ Musée - Compagnie EZO</source>
         <target>Video: Performance in situ Museum - Compagnie EZO</target>
       </trans-unit>
-      <trans-unit id="1355367991863371395" datatype="html">
-        <source>Scène ouverte MAGMA</source>
-        <target>MAGMA Open stage</target>
-      </trans-unit>
-      <trans-unit id="1311936214471600466" datatype="html">
-        <source>Représentation le vendredi 2 octobre 2026 à 20h au Théatre Quai de Scène à Strasbourg</source>
-        <target>Performance Friday, October 2, 2026 at 8 PM at Théatre Quai de Scène in Strasbourg</target>
-      </trans-unit>
-      <trans-unit id="4848231177053495405" datatype="html">
-        <source>Représentation le dimanche 25 octobre 2026 au CCN de Nantes</source>
-        <target>Performance Sunday, October 25, 2026 at CCN in Nantes</target>
-      </trans-unit>
-      <trans-unit id="4056387237856226574" datatype="html">
-        <source>Plus d&apos;informations</source>
-        <target>More information</target>
-      </trans-unit>
       <trans-unit id="4328702255864943783" datatype="html">
         <source>En savoir plus sur le duo</source>
         <target>Learn more about the duet</target>
+      </trans-unit>
+      <trans-unit id="3262277490908350664" datatype="html">
+        <source>Résidences de création</source>
+        <target>Creation residencies</target>
+      </trans-unit>
+      <trans-unit id="7387959702839782726" datatype="html">
+        <source>Du 11 au 15 janvier 2027 au KLAP Maison pour la danse à Marseille</source>
+        <target>January 11 to 15, 2027 at KLAP Maison pour la danse in Marseille</target>
+      </trans-unit>
+      <trans-unit id="4765601603776856620" datatype="html">
+        <source>Sortie de résidence</source>
+        <target>End-of-residency showing</target>
+      </trans-unit>
+      <trans-unit id="102285735155722818" datatype="html">
+        <source>Jeudi 4 février 2027 à l&apos;Université Lyon 2 à Bron</source>
+        <target>Thursday, February 4, 2027 at Université Lyon 2 in Bron</target>
+      </trans-unit>
+      <trans-unit id="7549756302899006512" datatype="html">
+        <source>Capture du documentaire Danser le lien</source>
+        <target>Still from the documentary Danser le lien</target>
+      </trans-unit>
+      <trans-unit id="1873484773965474567" datatype="html">
+        <source><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span&gt;"/>Documentaire <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Danser le lien<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+        <target><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span&gt;"/>Documentary <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Danser le lien<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></target>
+      </trans-unit>
+      <trans-unit id="5017162249142807245" datatype="html">
+        <source> Première du film le samedi 20 mars 2027 au Salon du Matrimoine au Rize à Villeurbanne. </source>
+        <target> Film premiere on Saturday, March 20, 2027 at the Salon du Matrimoine, Le Rize, Villeurbanne. </target>
+      </trans-unit>
+      <trans-unit id="7167331530983705088" datatype="html">
+        <source>Du 1<x id="START_SUPERSCRIPT" ctype="x-sup" equiv-text="&lt;sup&gt;"/>er<x id="CLOSE_SUPERSCRIPT" ctype="x-sup" equiv-text="&lt;/sup&gt;"/> au 4 février 2027 à l&apos;Université Lyon 2 à Bron</source>
+        <target>February 1 to 4, 2027 at Université Lyon 2 in Bron</target>
       </trans-unit>
     </body>
   </file>
