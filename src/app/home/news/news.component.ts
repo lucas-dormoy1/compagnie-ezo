@@ -17,8 +17,6 @@ const photo = (id: string): string => `assets/home/${id}.JPG`;
     imports: [NgOptimizedImage, MatCardModule, MatKnowMoreComponent, PhotoCarouselComponent],
 })
 export class NewsComponent {
-  public learnMoreAboutDuet: string = $localize`En savoir plus sur le duo`;
-  public learnMoreAboutFilm: string = $localize`En savoir plus sur le film`;
   public playDocuTeaser = false;
 
   public tuningCarouselLabel: string = $localize`Photos de la performance Tuning in to the senses au Parcours de l'art à Avignon`;
