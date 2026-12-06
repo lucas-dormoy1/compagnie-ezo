@@ -506,13 +506,13 @@
         <source> Redécouvrez le teaser des pièces de la compagnie </source>
         <target> Rediscover the teaser of the company&apos;s pieces </target>
       </trans-unit>
-      <trans-unit id="2746635556768697091" datatype="html">
-        <source> Répétition ouverte au public Aux Échappées Belles à Lyon le samedi 21 mars 2026 </source>
-        <target> Open rehearsal at Aux Échappées Belles in Lyon on Saturday, 21 March 2026 </target>
+      <trans-unit id="1560194070521936632" datatype="html">
+        <source> Répétition ouverte au public Aux Échappées Belles à Lyon le 21 mars 2026. </source>
+        <target> Open rehearsal at Aux Échappées Belles in Lyon on 21 March 2026. </target>
       </trans-unit>
-      <trans-unit id="2424712534159677200" datatype="html">
-        <source> Rencontres chorégraphiques Le Transverse à Paris le vendredi 10 avril 2026 </source>
-        <target> Rencontres chorégraphiques at Le Transverse in Paris on Friday, 10 April 2026 </target>
+      <trans-unit id="6927067210526685686" datatype="html">
+        <source> Rencontres chorégraphiques Le Transverse à Paris le 10 avril 2026. </source>
+        <target> Rencontres chorégraphiques at Le Transverse in Paris on 10 April 2026. </target>
       </trans-unit>
       <trans-unit id="3440318415499739415" datatype="html">
         <source>Performance jeune public</source>
@@ -997,6 +997,18 @@
       <trans-unit id="6338526960544122565" datatype="html">
         <source>Afficher les photos <x id="INDEX" equiv-text="index + 1"/> sur <x id="TOTAL" equiv-text="this.slides.length"/></source>
         <target>Show photos <x id="INDEX" equiv-text="index + 1"/> of <x id="TOTAL" equiv-text="this.slides.length"/></target>
+      </trans-unit>
+      <trans-unit id="1416256986516135026" datatype="html">
+        <source> Stage national de Passeurs de Danse au CCN de Nantes le 25 octobre 2026. </source>
+        <target> Passeurs de Danse national workshop at the CCN de Nantes on 25 October 2026. </target>
+      </trans-unit>
+      <trans-unit id="5530390539209604614" datatype="html">
+        <source> Scène ouverte MAGMA au Théâtre Quai de Scène à Strasbourg le 2 octobre 2026. </source>
+        <target> MAGMA open stage at the Théâtre Quai de Scène in Strasbourg on 2 October 2026. </target>
+      </trans-unit>
+      <trans-unit id="3205433111382742260" datatype="html">
+        <source> Journées du Patrimoine au MEM de Murol en septembre 2026 : Scolaire le 18 septembre et tout public le 20 septembre. </source>
+        <target> European Heritage Days at the MEM in Murol in September 2026: school performance on 18 September and public performance on 20 September. </target>
       </trans-unit>
     </body>
   </file>

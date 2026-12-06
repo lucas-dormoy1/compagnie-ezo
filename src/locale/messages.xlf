@@ -380,11 +380,11 @@
       <trans-unit id="5187009882101538598" datatype="html">
         <source><x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>Moon Souls<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/></source>
       </trans-unit>
-      <trans-unit id="2424712534159677200" datatype="html">
-        <source> Rencontres chorégraphiques Le Transverse à Paris le vendredi 10 avril 2026 </source>
+      <trans-unit id="6927067210526685686" datatype="html">
+        <source> Rencontres chorégraphiques Le Transverse à Paris le 10 avril 2026. </source>
       </trans-unit>
-      <trans-unit id="2746635556768697091" datatype="html">
-        <source> Répétition ouverte au public Aux Échappées Belles à Lyon le samedi 21 mars 2026 </source>
+      <trans-unit id="1560194070521936632" datatype="html">
+        <source> Répétition ouverte au public Aux Échappées Belles à Lyon le 21 mars 2026. </source>
       </trans-unit>
       <trans-unit id="1278203885243092816" datatype="html">
         <source>Chorégraphiée et interprétée par Estelle Bézombes</source>
@@ -748,6 +748,15 @@
       </trans-unit>
       <trans-unit id="6338526960544122565" datatype="html">
         <source>Afficher les photos <x id="INDEX" equiv-text="index + 1"/> sur <x id="TOTAL" equiv-text="this.slides.length"/></source>
+      </trans-unit>
+      <trans-unit id="1416256986516135026" datatype="html">
+        <source> Stage national de Passeurs de Danse au CCN de Nantes le 25 octobre 2026. </source>
+      </trans-unit>
+      <trans-unit id="3205433111382742260" datatype="html">
+        <source> Journées du Patrimoine au MEM de Murol en septembre 2026 : Scolaire le 18 septembre et tout public le 20 septembre. </source>
+      </trans-unit>
+      <trans-unit id="5530390539209604614" datatype="html">
+        <source> Scène ouverte MAGMA au Théâtre Quai de Scène à Strasbourg le 2 octobre 2026. </source>
       </trans-unit>
     </body>
   </file>
