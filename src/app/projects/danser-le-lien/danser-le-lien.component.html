@@ -1,0 +1,88 @@
+<div class="page">
+  <div class="title">
+    <h1 i18n>Danser le lien</h1>
+  </div>
+  <div class="subtitle">
+    <span i18n>Documentaire artistique</span>
+    <span i18n>Réalisé par Clotilde Amprimoz</span>
+    <span i18n>Avec Marielle Brun et Estelle Bézombes</span>
+    <span i18n>Création 2027</span>
+  </div>
+  <div class="video-wrapper">
+    @if (playTeaser) {
+      <iframe
+        class="video"
+        src="https://player.vimeo.com/video/1184129179?autoplay=1"
+        title="Teaser : Danser le lien - Compagnie EZO"
+        i18n-title
+        allow="autoplay; fullscreen; picture-in-picture; clipboard-write"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    } @else {
+      <button
+        type="button"
+        class="video-thumbnail"
+        (click)="playTeaser = true"
+        aria-label="Lire le teaser du documentaire Danser le lien"
+        i18n-aria-label
+      >
+        <img ngSrc="assets/home/docu_danse.jpg" alt="" fill priority />
+        <span class="play-icon" aria-hidden="true"></span>
+      </button>
+    }
+  </div>
+  <div class="paragraphe with-image">
+    <img
+      ngSrc="assets/projects/danser-le-lien/danser_le_lien_1.JPG"
+      class="image"
+      alt="Deux danseuses en mouvement dans le documentaire Danser le lien"
+      i18n-alt
+      width="2000"
+      height="1373"
+    />
+    <div class="blue-frame">
+      <div class="container">
+        <h2 class="a-propos" i18n>À propos du film</h2>
+        <p i18n>
+          Ce documentaire est un voyage dans lequel s’entremêlent des questions
+          de transmission intergénérationnelle, en particulier de transmission
+          corporelle mère-fille, à travers la matière de l’improvisation dansée. Celle-ci
+          célèbre à la fois l’instant, l’éphémérité du geste et en même
+          temps son prolongement à travers ce fil invisible qui relie deux
+          générations.
+        </p>
+        <p i18n>
+          Un rituel contemporain pour que les mémoires du corps se transmettent,
+          non pour être conservées, ni rejouées mais pour être transmutées à
+          travers l’improvisation dansée, fil à relier et poésie libératrice du
+          corps.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="paragraphe with-image reversed">
+    <img
+      ngSrc="assets/projects/danser-le-lien/danser_le_lien_2.JPG"
+      class="image"
+      alt="Deux danseuses en équilibre sur une jambe dans un studio de danse"
+      i18n-alt
+      width="2000"
+      height="1472"
+    />
+    <div class="blue-frame">
+      <div class="container representations">
+        <h2 class="a-propos" i18n>Projections</h2>
+        <ul>
+          <li i18n>
+            Première du film le samedi 20 mars 2027 au Salon du Matrimoine au
+            Rize à Villeurbanne.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="additional-info">
+  <app-supporters [keys]="['choreactif', 'floreEtSens']" />
+</div>

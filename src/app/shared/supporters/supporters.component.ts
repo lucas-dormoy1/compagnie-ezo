@@ -7,6 +7,8 @@ export interface Supporter {
   width: number;
   height: number;
   label?: string;
+  /** Affiche le logo sur une pastille blanche (logos qui ne peuvent pas être détourés) */
+  tile?: boolean;
 }
 
 export type SupporterKey = keyof typeof SUPPORTERS;
@@ -33,6 +35,8 @@ export const SUPPORTERS = {
   leveilleur: { src: 'assets/soutiens/logo-leveilleur-scop.png', alt: $localize`logo de l'Éveilleur`, width: 200, height: 80 },
   deltaPi: { src: 'assets/soutiens/delta_pi.png', alt: $localize`logo de Delta Pi`, width: 200, height: 80 },
   duncanCenter: { src: 'assets/soutiens/logo_duncan_center.png', alt: $localize`logo du Duncan Dance Research Center`, width: 200, height: 80 },
+  choreactif: { src: 'assets/soutiens/choreactif.png', alt: $localize`logo de Choré'actif`, width: 200, height: 39 },
+  floreEtSens: { src: 'assets/soutiens/flore_et_sens.png', alt: $localize`logo de Flore & Sens`, width: 200, height: 92, tile: true },
   lyon2: { src: 'assets/soutiens/Logo_Université_Lumière_Lyon_2.png', alt: $localize`logo de l'Université Lumière Lyon 2`, width: 200, height: 80 },
 } satisfies Record<string, Supporter>;
 

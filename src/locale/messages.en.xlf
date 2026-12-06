@@ -1010,6 +1010,74 @@
         <source> Journées du Patrimoine au MEM de Murol en septembre 2026 : Scolaire le 18 septembre et tout public le 20 septembre. </source>
         <target> European Heritage Days at the MEM in Murol in September 2026: school performance on 18 September and public performance on 20 September. </target>
       </trans-unit>
+      <trans-unit id="3033664334457047647" datatype="html">
+        <source>Danser le lien</source>
+        <target>Danser le lien</target>
+      </trans-unit>
+      <trans-unit id="1795406105769838404" datatype="html">
+        <source>Documentaire artistique</source>
+        <target>Artistic documentary</target>
+      </trans-unit>
+      <trans-unit id="8285179922778353565" datatype="html">
+        <source>Réalisé par Clotilde Amprimoz</source>
+        <target>Directed by Clotilde Amprimoz</target>
+      </trans-unit>
+      <trans-unit id="6942200303396101333" datatype="html">
+        <source>Avec Marielle Brun et Estelle Bézombes</source>
+        <target>With Marielle Brun and Estelle Bézombes</target>
+      </trans-unit>
+      <trans-unit id="6015618018150024174" datatype="html">
+        <source>Création 2027</source>
+        <target>2027 Creation</target>
+      </trans-unit>
+      <trans-unit id="2350783393429706892" datatype="html">
+        <source>Image du documentaire Danser le lien</source>
+        <target>Still from the documentary Danser le lien</target>
+      </trans-unit>
+      <trans-unit id="2626963210180598799" datatype="html">
+        <source>À propos du film</source>
+        <target>About the film</target>
+      </trans-unit>
+      <trans-unit id="1633306684278535718" datatype="html">
+        <source>Projections</source>
+        <target>Screenings</target>
+      </trans-unit>
+      <trans-unit id="5017162249142807245" datatype="html">
+        <source> Première du film le samedi 20 mars 2027 au Salon du Matrimoine au Rize à Villeurbanne. </source>
+        <target> Premiere of the film on Saturday, March 20, 2027 at the Salon du Matrimoine at Le Rize in Villeurbanne. </target>
+      </trans-unit>
+      <trans-unit id="7951994596835967789" datatype="html">
+        <source>Documentaire artistique réalisé par Clotilde Amprimoz, avec Marielle Brun et Estelle Bézombes. </source>
+        <target>Artistic documentary directed by Clotilde Amprimoz, with Marielle Brun and Estelle Bézombes. </target>
+      </trans-unit>
+      <trans-unit id="4896542210197776305" datatype="html">
+        <source>Deux danseuses en mouvement dans le documentaire Danser le lien</source>
+        <target>Two dancers in motion in the documentary Danser le lien</target>
+      </trans-unit>
+      <trans-unit id="7250786023714104473" datatype="html">
+        <source>Deux danseuses en équilibre sur une jambe dans un studio de danse</source>
+        <target>Two dancers balancing on one leg in a dance studio</target>
+      </trans-unit>
+      <trans-unit id="903201903266325191" datatype="html">
+        <source> Ce documentaire est un voyage dans lequel s’entremêlent des questions de transmission intergénérationnelle, en particulier de transmission corporelle mère-fille, à travers la matière de l’improvisation dansée. Celle-ci célèbre à la fois l’instant, l’éphémérité du geste et en même temps son prolongement à travers ce fil invisible qui relie deux générations. </source>
+        <target> This documentary is a journey that weaves together questions of intergenerational transmission, in particular bodily transmission from mother to daughter, through the medium of dance improvisation. It celebrates both the moment, the ephemerality of the gesture, and at the same time its continuation through the invisible thread that connects two generations. </target>
+      </trans-unit>
+      <trans-unit id="5460962368236326028" datatype="html">
+        <source> Un rituel contemporain pour que les mémoires du corps se transmettent, non pour être conservées, ni rejouées mais pour être transmutées à travers l’improvisation dansée, fil à relier et poésie libératrice du corps. </source>
+        <target> A contemporary ritual through which the memories of the body are passed on, not to be preserved or replayed, but to be transmuted through dance improvisation, a thread that binds and a liberating poetry of the body. </target>
+      </trans-unit>
+      <trans-unit id="3047561908194618935" datatype="html">
+        <source>En savoir plus sur le film</source>
+        <target>Learn more about the film</target>
+      </trans-unit>
+      <trans-unit id="7299072395246384028" datatype="html">
+        <source>logo de Choré&apos;actif</source>
+        <target>Choré&apos;actif logo</target>
+      </trans-unit>
+      <trans-unit id="5669287524726115015" datatype="html">
+        <source>logo de Flore &amp; Sens</source>
+        <target>Flore &amp; Sens logo</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
