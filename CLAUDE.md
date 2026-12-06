@@ -8,7 +8,8 @@ Site web de la Compagnie EZO (compagnie de danse contemporaine). Application Ang
 
 - **Serveur de dev (français) :** `npm run serve:fr` → localhost:4200
 - **Serveur de dev (anglais) :** `npm run serve:en`
-- **Build de production :** `ng build --aot --configuration "production" --localize`
+- **Build de production :** `npm run build` (= `ng build --aot --configuration production --localize`)
+- **Test iso-prod (FR + EN) :** `npm run serve:prod` → build prod + émulateur Firebase Hosting sur localhost:5000 (mêmes rewrites/headers que la prod)
 - **Extraction des chaînes i18n :** `npm run translate`
 - **Déployer :** `firebase deploy -m "<message>" --only hosting`
 

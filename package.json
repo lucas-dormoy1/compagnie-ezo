@@ -4,6 +4,8 @@
   "scripts": {
     "serve:en": "ng serve --configuration=en",
     "serve:fr": "ng serve --configuration=fr",
+    "build": "ng build --aot --configuration production --localize",
+    "serve:prod": "npm run build && npx firebase-tools emulators:start --only hosting",
     "translate": "ng extract-i18n --output-path src/locale"
   },
   "private": true,
